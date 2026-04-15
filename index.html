@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wellness Drink</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="sidebar-overlay" id="overlay" onclick="closeSidebar()"></div>
+
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-profile">
+        <div class="avatar">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"/>
+            </svg>
+        </div>
+        <span>Profil Name</span>
+    </div>
+    <nav class="sidebar-nav">
+        <a href="#" onclick="showPage('home'); closeSidebar();">Home</a>
+        <a href="#" onclick="showPage('list'); closeSidebar();">Jelajahi Resep</a>
+    </nav>
+    <div class="sidebar-footer">
+        <h4>About Us</h4>
+        <div class="contact-item">+62-821-9520-9369</div>
+        <div class="contact-item">jchandra10@student.ciputra.ac.id</div>
+    </div>
+</aside>
+
+<div class="page active" id="page-home">
+    <nav class="navbar">
+        <div class="navbar-left">
+            <button class="hamburger" onclick="toggleSidebar()"><span></span><span></span><span></span></button>
+            <div class="navbar-links">
+                <a href="#">Register Now</a>
+                <a href="#" onclick="showPage('list')">Jelajahi Resep</a>
+                <a href="#">Log in</a>
+            </div>
+        </div>
+        <div class="brand">
+            <div class="brand-icon"><img src="image/logo wellness.png" alt="logo"></div>
+            <span class="brand-name">Wellness Drink</span>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>TEMUKAN RESEP FAVORITMU</h1>
+            <p>Dari hangatnya kopi pagi hingga segarnya jus buah,<br>kami hadirkan berbagai resep minuman yang mudah<br>dibuat dan nikmat dinikmati kapan saja.</p>
+        </div>
+    </div>
+
+    <div class="search-section">
+        <div class="search-bar">
+            <span>🔍 Search Bar</span>
+        </div>
+    </div>
+
+    <div class="categories">
+        <div class="cat-card" onclick="filterAndGo('Teh')">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400&q=80" alt="Teh">
+            <span class="cat-label">Teh</span>
+        </div>
+        <div class="cat-card" onclick="filterAndGo('Kopi')">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80" alt="Kopi">
+            <span class="cat-label">Kopi</span>
+        </div>
+        <div class="cat-card" onclick="filterAndGo('Jus')">
+            <img src="https://images.unsplash.com/photo-1610970881699-44a5587cabec?w=400&q=80" alt="Jus">
+            <span class="cat-label">Jus</span>
+        </div>
+        <div class="cat-card" onclick="filterAndGo('Lainnya')">
+            <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=400&q=80" alt="Lain nya">
+            <span class="cat-label">Lain nya</span>
+        </div>
+    </div>
+    <footer>Wellness Drink</footer>
+</div>
+
+<div class="page" id="page-list">
+    <nav class="navbar">
+        <div class="navbar-left">
+            <button class="hamburger" onclick="toggleSidebar()"><span></span><span></span><span></span></button>
+        </div>
+        <div class="navbar-links-center">
+            <button class="nav-btn" onclick="showPage('home')">← Back</button>
+            <button class="nav-btn" onclick="showPage('home')"> Home Page</button>
+        </div>
+        <div class="brand">
+            <div class="brand-icon"><img src="image/logo wellness.png" alt="logo"></div>
+            <span class="brand-name">Wellness Drink</span>
+        </div>
+    </nav>
+
+    <div class="recipe-list-container">
+        <div class="search-bar-list">
+            <span>🔍 Search Bar</span>
+        </div>
+
+        <div class="recipe-item" onclick="showPage('detail')">
+            <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=300" alt="Teh Tarik">
+            <div class="recipe-item-content">
+                <div class="recipe-title-box">Teh Tarik</div>
+                <p>Teh Tarik adalah minuman teh susu khas Asia Tenggara yang terkenal dengan cita rasa manis, creamy, dan aroma teh yang kuat. Disebut "tarik" karena proses pembuatannya dilakukan dengan menuangkan teh dari satu wadah ke wadah lain secara berulang hingga berbusa dan tercampur sempurna.</p>
+            </div>
+        </div>
+        <div class="recipe-item" onclick="showPage('detail')">
+            <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=300" alt="Teh Tarik">
+            <div class="recipe-item-content">
+                <div class="recipe-title-box">Teh Tarik</div>
+                <p>Teh Tarik adalah minuman teh susu khas Asia Tenggara yang terkenal dengan cita rasa manis, creamy, dan aroma teh yang kuat...</p>
+            </div>
+        </div>
+    </div>
+    <footer>Wellness Drink</footer>
+</div>
+
+<div class="page" id="page-detail">
+    <nav class="navbar">
+        <div class="navbar-left">
+            <button class="hamburger" onclick="toggleSidebar()"><span></span><span></span><span></span></button>
+        </div>
+        <div class="navbar-links-center">
+            <button class="nav-btn" onclick="showPage('list')">← Back</button>
+            <button class="nav-btn" onclick="showPage('home')"> Home Page</button>
+        </div>
+        <div class="brand">
+            <div class="brand-icon"><img src="image/logo wellness.png" alt="logo"></div>
+            <span class="brand-name">Wellness Drink</span>
+        </div>
+    </nav>
+
+    <div class="detail-container">
+        <div class="search-bar-list">
+            <span>🔍 Search Bar</span>
+        </div>
+
+        <div class="detail-hero-section">
+            <div class="detail-img-box">
+                <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=600" alt="Teh Tarik">
+                <div class="detail-title-label">Teh Tarik</div>
+            </div>
+            <div class="detail-description-card">
+                <p>Teh Tarik adalah minuman teh susu khas Asia Tenggara yang terkenal dengan cita rasa manis, creamy, dan aroma teh yang kuat. Disebut "tarik" karena proses pembuatannya dilakukan dengan menuangkan teh dari satu wadah ke wadah lain secara berulang hingga berbusa dan tercampur sempurna.</p>
+            </div>
+        </div>
+
+        <div class="detail-info-grid">
+            <div class="info-column">
+                <h3>Alat & bahan</h3>
+                <p><strong>Alat :</strong></p>
+                <ul>
+                    <li>2 gelas atau mug tahan panas</li>
+                    <li>1 teko kecil / gelas ukur tahan panas</li>
+                    <li>Sendok makan</li>
+                    <li>Saringan teh (jika menggunakan teh bubuk)</li>
+                    <li>Panci kecil (opsional)</li>
+                </ul>
+                <p><strong>Bahan :</strong></p>
+                <ul>
+                    <li>1 kantong teh hitam atau 1 sendok teh bubuk</li>
+                    <li>2-3 sdm susu kental manis</li>
+                    <li>Air panas secukupnya</li>
+                </ul>
+            </div>
+
+            <div class="info-column">
+                <h3>Langkah-langkah</h3>
+                <p><strong>Langkah 1 - Mendidihkan Air</strong></p>
+                <p>Jika belum tersedia air panas: Masukkan air ke dalam panci, panaskan hingga mendidih, lalu diamkan 30-60 detik.</p>
+                <p><strong>Langkah 2 - Menyeduh Teh</strong></p>
+                <p>Seduh teh dalam gelas atau teko dengan air panas, diamkan 3-5 menit hingga warna teh pekat.</p>
+            </div>
+
+            <div class="info-column">
+                <h3>Informasi Kalori (Per 1 Gelas ±250 ml)</h3>
+                <ul>
+                    <li>Kalori: ±150-200 kkal</li>
+                    <li>Karbohidrat: ±25-30 gram</li>
+                    <li>Gula: ±20-25 gram</li>
+                    <li>Lemak: ±4-6 gram</li>
+                    <li>Protein: ±3-5 gram</li>
+                </ul>
+                <p><em>*Nilai dapat berubah tergantung jumlah susu dan gula yang digunakan.</em></p>
+            </div>
+        </div>
+    </div>
+    <footer>Wellness Drink</footer>
+</div>
+
+<script>
+    function showPage(pageId) {
+        document.querySelectorAll('.page').forEach(p => {
+            p.classList.remove('active');
+            p.style.display = 'none';
+        });
+        const target = document.getElementById('page-' + pageId);
+        if (target) {
+            target.classList.add('active');
+            target.style.display = 'flex';
+        }
+        window.scrollTo(0, 0);
+    }
+
+    function toggleSidebar() {
+        document.getElementById('sidebar').classList.toggle('open');
+        document.getElementById('overlay').classList.toggle('show');
+    }
+
+    function closeSidebar() {
+        document.getElementById('sidebar').classList.remove('open');
+        document.getElementById('overlay').classList.remove('show');
+    }
+
+    function filterAndGo(cat) {
+        showPage('list');
+    }
+</script>
+</body>
+</html>
